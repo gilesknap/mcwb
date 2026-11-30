@@ -8,5 +8,5 @@ Technical reference material including APIs and release notes.
 
 API <_api/mcwb>
 genindex
-Release Notes <https://github.com/mcipc-tools/mcwb/releases>
+Release Notes <https://github.com/gilesknap/mcwb/releases>
 ```
