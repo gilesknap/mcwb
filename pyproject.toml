@@ -39,7 +39,7 @@ dev = [
 mcwb = "mcwb.__main__:main"
 
 [project.urls]
-GitHub = "https://github.com/mcipc-tools/mcwb"
+GitHub = "https://github.com/gilesknap/mcwb"
 
 [[project.authors]] # Further authors may be added by duplicating this section
 email = "mail@richard-neumann.de"

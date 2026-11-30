@@ -1,5 +1,5 @@
-[![CI](https://github.com/mcipc-tools/mcwb/actions/workflows/ci.yml/badge.svg)](https://github.com/mcipc-tools/mcwb/actions/workflows/ci.yml)
-[![Coverage](https://codecov.io/gh/mcipc-tools/mcwb/branch/main/graph/badge.svg)](https://codecov.io/gh/mcipc-tools/mcwb)
+[![CI](https://github.com/gilesknap/mcwb/actions/workflows/ci.yml/badge.svg)](https://github.com/gilesknap/mcwb/actions/workflows/ci.yml)
+[![Coverage](https://codecov.io/gh/gilesknap/mcwb/branch/main/graph/badge.svg)](https://codecov.io/gh/gilesknap/mcwb)
 [![PyPI](https://img.shields.io/pypi/v/mcwb.svg)](https://pypi.org/project/mcwb)
 [![License](https://img.shields.io/badge/License-GPLv3%2B-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
@@ -10,10 +10,10 @@ A Minecraft world builder library.
 
 What            | Where
 :---:           | :---:
-Source          | <https://github.com/mcipc-tools/mcwb>
+Source          | <https://github.com/gilesknap/mcwb>
 PyPI            | `pip install mcwb`
-Documentation   | <https://mcipc-tools.github.io/mcwb>
-Releases        | <https://github.com/mcipc-tools/mcwb/releases>
+Documentation   | <https://gilesknap.github.io/mcwb>
+Releases        | <https://github.com/gilesknap/mcwb/releases>
 
 ## Quick start
 
@@ -39,7 +39,7 @@ To refresh it for a newer Minecraft release, run:
     uv run python scripts/generate_items.py
 
 ## Credits
-Many thanks to all contributors to the [Minecraft Wiki](https://minecraft.gamepedia.com/) and the [Wiki.vg](https://wiki.vg/Main_Page).
+Many thanks to all contributors to the [Minecraft Wiki](https://minecraft.wiki/), which now also hosts the protocol documentation from the former wiki.vg.
 
 ## License
 Copyright (C) 2018-2021 Richard Neumann <mail at richard dash neumann period de>
@@ -65,4 +65,4 @@ This program is free software and is not affiliated with Mojang.
 
 <!-- README only content. Anything below this line won't be included in index.md -->
 
-See https://mcipc-tools.github.io/mcwb for more detailed documentation.
+See https://gilesknap.github.io/mcwb for more detailed documentation.

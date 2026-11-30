@@ -8,7 +8,7 @@ distribution_name: mcwb
 docker: false
 docs_type: sphinx
 git_platform: github.com
-github_org: mcipc-tools
+github_org: gilesknap
 package_name: mcwb
 pypi: true
 repo_name: mcwb
